@@ -31,11 +31,9 @@ How to debug inside your IDE is outside the scope of this.
 * [PhpStorm](https://www.jetbrains.com/help/phpstorm/debugging-with-phpstorm-ultimate-guide.html)
 * VSCode: There is no one way to do this as it depends on third party extensions.
 
-# Drupal Env Config
+# Enable the Xdebug PHP Module
 
 Now you that your IDE is configured to run Xdebug, we have to get the environment ready. The Lando environment comes with Xdebug disabled completely.
-
-## Enable the Xdebug PHP Module
 
 To turn on (enable the xdebug PHP module, not start debugging) the extension there are two options:
 * `lando xdebug-on`: Turns on Xdebug temporarily until `lando rebuild` or `lando destroy`. In the same vein, you can turn off Xdebug again with `lando xdebug-off`.
