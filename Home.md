@@ -10,7 +10,7 @@ This project is just one module in the parent project, [Drupal Env](https://gith
 
 Running this command will get you started immediately `./robo.sh lando:init`
 More information:
-* [Using the environment](/wiki/Using-the-environment-(Personal))
+* [Using the environment](/mattsqd/drupal-env-lando/wiki/Using-the-environment-(Personal))
 
 
 
