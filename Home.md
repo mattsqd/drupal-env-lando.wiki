@@ -9,6 +9,8 @@ This project is just one module in the parent project, [Drupal Env](https://gith
 # Starting the environment (Personal)
 
 Running this command will get you started immediately `./robo.sh lando:init`
+More information:
+* [Using the environment](/wiki/Using-the-environment-(Personal))
 
 
 
