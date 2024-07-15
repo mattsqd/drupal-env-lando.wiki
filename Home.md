@@ -45,16 +45,16 @@ To turn on (enable the xdebug PHP module, not start debugging) the extension the
 * `lando xdebug-on`: Turns on Xdebug temporarily until `lando rebuild` or `lando destroy`. In the same vein, you can turn off Xdebug again with `lando xdebug-off`.
 * `lando:xdebug-toggle-on-by-default`: Turns on Xdebug on until the command is run again.
 
-#### Start Debugging
+### Start Debugging
 
 As long as any of the options below are set, your IDE must be listening to for Xdebug requests for the debugger to start. Please see your IDEs documentation on how to do this.
 
-##### Start via URL / Cookie
+#### Start via URL / Cookie
 
 Appending `?XDEBUG_SESSION`, `?XDEBUG_TRIGGER`, or `?XDEBUG_SESSION_START` to the URL will cause Xdebug to connect to your IDE for just that request.
 Appending `?XDEBUG_SESSIONS_START=somevalue` to the URL will cause Xdebug to connect to your IDE until the session cookie (XDEBUG_SESSION) is deleted or `?XDEBUG_SESSION_STOP` is appended to the URL instead.
 
-##### Start for every request
+#### Start for every request
 
 This is useful for debugging CLI (Drush) requests or if you want to have zero steps besides start listening for your requests in your IDE to start Xdebug.
 
