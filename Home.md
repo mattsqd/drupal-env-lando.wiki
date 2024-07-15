@@ -11,6 +11,8 @@ This project is just one module in the parent project, [Drupal Env](https://gith
 Running this command will get you started immediately `./robo.sh lando:init`
 More information:
 * [Using the environment](/mattsqd/drupal-env-lando/wiki/Using-the-environment-(Personal))
+* [Xdebug](/mattsqd/drupal-env-lando/wiki/XDebug-(Personal))
+* [FAQ/Quirks](/mattsqd/drupal-env-lando/wiki/FAQ---Quirks)
 
 
 
