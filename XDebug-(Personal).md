@@ -24,7 +24,7 @@ Your project root MUST be mapped to `/app` inside of the remote server (Lando).
 
 The configuration for VSCode should be in the `.vscode/launch.json`. There should be no other configuration.
 
-## Running the debugger
+# Running the debugger
 
 How to debug inside your IDE is outside the scope of this.
 
