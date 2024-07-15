@@ -1,10 +1,8 @@
-# Xdebug
-
-## IDE Configuration
+# IDE Configuration
 
 Before you can use Xdebug, you must configure your IDE.
 
-### PhpStorm
+## PhpStorm
 
 The environment ships with a shared PHP Remote Debug server. It can be found at `.run/appserver.run.xml`. But, before you can use it, you must configure a 'server' for it to connect to. Luckily, Drupal Env ships with a command to add this server:
 
@@ -22,37 +20,37 @@ Click the 3 little dots next to `appserver` to see the server configuration.
 
 Your project root MUST be mapped to `/app` inside of the remote server (Lando).
 
-### VSCode
+## VSCode
 
 The configuration for VSCode should be in the `.vscode/launch.json`. There should be no other configuration.
 
-### Running the debugger
+## Running the debugger
 
 How to debug inside your IDE is outside the scope of this.
 
 * [PhpStorm](https://www.jetbrains.com/help/phpstorm/debugging-with-phpstorm-ultimate-guide.html)
 * VSCode: There is no one way to do this as it depends on third party extensions.
 
-## Drupal Env Config
+# Drupal Env Config
 
 Now you that your IDE is configured to run Xdebug, we have to get the environment ready. The Lando environment comes with Xdebug disabled completely.
 
-### Enable the Xdebug PHP Module
+## Enable the Xdebug PHP Module
 
 To turn on (enable the xdebug PHP module, not start debugging) the extension there are two options:
 * `lando xdebug-on`: Turns on Xdebug temporarily until `lando rebuild` or `lando destroy`. In the same vein, you can turn off Xdebug again with `lando xdebug-off`.
 * `lando:xdebug-toggle-on-by-default`: Turns on Xdebug on until the command is run again.
 
-## Start Debugging
+# Start Debugging
 
 As long as any of the options below are set, your IDE must be listening to for Xdebug requests for the debugger to start. Please see your IDEs documentation on how to do this.
 
-### Start via URL / Cookie
+## Start via URL / Cookie
 
 Appending `?XDEBUG_SESSION`, `?XDEBUG_TRIGGER`, or `?XDEBUG_SESSION_START` to the URL will cause Xdebug to connect to your IDE for just that request.
 Appending `?XDEBUG_SESSIONS_START=somevalue` to the URL will cause Xdebug to connect to your IDE until the session cookie (XDEBUG_SESSION) is deleted or `?XDEBUG_SESSION_STOP` is appended to the URL instead.
 
-### Start for every request
+## Start for every request
 
 This is useful for debugging CLI (Drush) requests or if you want to have zero steps besides start listening for your requests in your IDE to start Xdebug.
 
