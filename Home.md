@@ -6,6 +6,10 @@ Use the navigation on the right to learn more about the environment. Sections wi
 
 This project is just one module in the parent project, [Drupal Env](https://github.com/mattsqd/drupal-env). Installation steps can be found in [the wiki](https://github.com/mattsqd/drupal-env/wiki). Please follow it's installation steps to continue. It should guide you through the steps of allowing you to choose this project as a local environment.
 
+More information:
+* [Post installation tasks](/mattsqd/drupal-env/wiki/Post-installation) (from the Drupal Env parent project):
+* [Configuring the environment](/mattsqd/drupal-env-lando/wiki/Configuring-the-environment-(Shared))
+
 # Starting the environment (Personal)
 
 Running this command will get you started immediately `./robo.sh lando:init`
