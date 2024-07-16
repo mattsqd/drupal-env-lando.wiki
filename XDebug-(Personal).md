@@ -29,7 +29,7 @@ The configuration for VSCode should be in the `.vscode/launch.json`. There shoul
 How to debug inside your IDE is outside the scope of this.
 
 * [PhpStorm](https://www.jetbrains.com/help/phpstorm/debugging-with-phpstorm-ultimate-guide.html)
-* VSCode: There is no one way to do this as it depends on third party extensions.
+* VSCode: There is no one way to do this as it depends on third party extensions. [VSCode Plugin](https://marketplace.visualstudio.com/items?itemName=xdebug.php-debug)
 
 # Enable the Xdebug PHP Module
 
