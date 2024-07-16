@@ -58,5 +58,13 @@ Reminder: If you turned on Xdebug via `lando xdebug-on`, you'll need to run that
 
 **Warning:** You will see "Step Debug" warnings about Xdebug not being able to connect when running CLI commands if you IDE is not listening. If you want to have Xdebug always connecting AND this warnings get too annoying, you can comment out log_level in `lando-config/php.ini`. This is a shared configuration for the local, not a personal configuration. You must `lando rebuild` for this to take effect.
 
+## Troubleshoot
 
+There 2 minimum things that are required to make Xdebug work:
+
+- The Xdebug PHP module must be enabled, confirm with `lando ssh -c 'php -m | grep xdebug'`. It should print 'xdebug'
+  - If not see 'Enabling Xdebug' section above.
+- Your IDE must be listening for Xdebug connections. See the 'Configure Xdebug for X' sections. `lando drush eval 'print_r(getenv());' | grep XDEBUG_SESSION`
+
+Once those are in place, you now have to make sure Xdebug is trying to connect to your IDE.
 
