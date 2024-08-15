@@ -12,7 +12,11 @@ More information:
 
 # Starting the environment (Personal)
 
-Running this command will get you started immediately `./robo.sh lando:init`
+Running this command will get you started immediately `composer install && ./robo.sh lando:init`
+
+https://getcomposer.org/ (Version 2 installed locally)
+https://lando.dev/download/ (Must be using the latest)
+
 More information:
 * [Using the environment](/mattsqd/drupal-env-lando/wiki/Using-the-environment-(Personal))
 * [Xdebug](/mattsqd/drupal-env-lando/wiki/XDebug-(Personal))
