@@ -18,6 +18,7 @@ Required software:
 * https://lando.dev/download/ (Must be using the latest)
 
 Running this command will get you started immediately `composer install && ./robo.sh lando:init`
+That is only required the first time. Afterwards you will use: `./composer.sh` instead of `composer`. And starting Lando is the same as any other Lando project: `lando start`.
 
 More information:
 * [Using the environment](/mattsqd/drupal-env-lando/wiki/Using-the-environment-(Personal))
